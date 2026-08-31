@@ -1,0 +1,16 @@
+{
+  "name": "Unfiltered Doaba",
+  "short_name": "Unfiltered Doaba",
+  "description": "Real People. Real Stories. Real Doaba. Independent regional digital storytelling platform based in Nawanshahr, Punjab.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#04101e",
+  "theme_color": "#00203f",
+  "icons": [
+    {
+      "src": "assets/images/logo.png",
+      "sizes": "192x192 512x512",
+      "type": "image/png"
+    }
+  ]
+}

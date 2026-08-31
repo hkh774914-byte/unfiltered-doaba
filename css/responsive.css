@@ -1,0 +1,195 @@
+/* ==========================================================================
+   RESPONSIVE STYLES (responsive.css)
+   ========================================================================== */
+
+/* --- Tablet / Medium Screens (max-width: 1024px) --- */
+@media (max-width: 1024px) {
+  .nav-menu,
+  .nav-cta-desktop {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+
+  /* Hero Section */
+  .hero-section {
+    padding-top: calc(var(--header-height) + 1.5rem);
+    min-height: auto;
+    min-height: 100svh;
+  }
+
+  .hero-container {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .hero-stats-wrap {
+    justify-content: flex-start;
+  }
+
+  .hero-stats-glass {
+    max-width: 100%;
+  }
+
+  .hero-sidebar-indicators {
+    display: none;
+  }
+
+  /* Section 01 & 02 Layouts */
+  .section-01-grid,
+  .section-02-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .stories-grid-ref,
+  .services-glass-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Editorial Stories */
+  .stories-editorial-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Packages */
+  .packages-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .package-card.featured {
+    transform: none;
+  }
+
+  /* Instagram */
+  .insta-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Contact */
+  .contact-section-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Work grid on tablet - stays 2 cols, that's fine */
+  .work-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Footer */
+  .footer-top {
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+  }
+
+  /* Inner page hero heading scale */
+  .page-hero .section-heading {
+    font-size: clamp(2rem, 5vw, 3.5rem) !important;
+  }
+}
+
+/* --- Mobile Screens (max-width: 640px) --- */
+@media (max-width: 640px) {
+  :root {
+    --header-height: 64px;
+  }
+
+  .brand-logo-img {
+    height: 36px;
+    max-width: 160px;
+  }
+
+  .hero-ambient-glow {
+    display: none;
+  }
+
+  .hero-headline {
+    font-size: clamp(2.5rem, 11vw, 3.25rem);
+    margin-bottom: 1.25rem;
+  }
+
+  .hero-badge-wrap {
+    gap: 0.5rem;
+  }
+
+  .hero-gurmukhi-badge {
+    flex-wrap: wrap;
+    padding: 0.5rem 0.875rem;
+  }
+
+  .hero-stats-glass {
+    padding: 1.25rem;
+    gap: 1.25rem;
+  }
+
+  .hero-brand-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.625rem;
+  }
+
+  .brand-quad-item {
+    padding: 0.75rem;
+  }
+
+  .brand-quad-title {
+    font-size: 0.8125rem;
+  }
+
+  .brand-quad-sub {
+    font-size: 0.625rem;
+  }
+
+  .hero-trust-chips {
+    gap: 0.625rem;
+  }
+
+  .trust-chip {
+    font-size: 0.6875rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .stories-grid-ref,
+  .services-glass-grid,
+  .work-grid,
+  .packages-grid,
+  .stories-editorial-grid,
+  .insta-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-group.full-width {
+    grid-column: span 1;
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+
+  .whatsapp-float {
+    bottom: 1.25rem;
+    right: 1.25rem;
+    width: 52px;
+    height: 52px;
+  }
+}
