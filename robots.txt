@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://unfiltereddoaba.com/sitemap.xml
+Sitemap: https://unfiltered-doaba.vercel.app/sitemap.xml

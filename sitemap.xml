@@ -1,37 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://unfiltereddoaba.com/</loc>
+    <loc>https://unfiltered-doaba.vercel.app/</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://unfiltereddoaba.com/pages/stories.html</loc>
+    <loc>https://unfiltered-doaba.vercel.app/pages/stories.html</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://unfiltereddoaba.com/pages/promote.html</loc>
+    <loc>https://unfiltered-doaba.vercel.app/pages/promote.html</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://unfiltereddoaba.com/pages/work.html</loc>
+    <loc>https://unfiltered-doaba.vercel.app/pages/work.html</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://unfiltereddoaba.com/pages/about.html</loc>
+    <loc>https://unfiltered-doaba.vercel.app/pages/about.html</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://unfiltereddoaba.com/pages/contact.html</loc>
+    <loc>https://unfiltered-doaba.vercel.app/pages/contact.html</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
